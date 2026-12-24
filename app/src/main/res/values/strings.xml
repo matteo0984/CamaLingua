@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CamaLingua</string>
+    <string name="accessibility_label">Scorciatoia traduzione schermo</string>
+    <string name="accessibility_summary">Avvia la traduzione con i tasti volume</string>
+    <string name="accessibility_description">Rileva la combinazione dei tasti volume scelta nell\'app per avviare la traduzione dello schermo. Il servizio riceve gli eventi dei tasti fisici solo per riconoscere la combinazione: non legge il contenuto delle finestre e non registra né invia i tasti premuti.</string>
+</resources>

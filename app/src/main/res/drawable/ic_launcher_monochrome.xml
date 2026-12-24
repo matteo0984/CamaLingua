@@ -1,0 +1,17 @@
+<!-- Versione a un solo colore per le icone a tema di Android 13+. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.88"
+        android:scaleY="0.88">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M27,60 L27,46 Q27,32 34,24 Q42,33 55,33 C70,33 82,42 84,53 Q85,61 77,63 L52,67 L37,83 Q35,85 35,81 L35,68 Q27,67 27,60 Z M44.5,46 a9.5,9.5 0 1,0 19,0 a9.5,9.5 0 1,0 -19,0 Z M52,46 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0 Z" />
+    </group>
+</vector>
